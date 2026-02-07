@@ -177,9 +177,21 @@ Each of 8 Kutas with:
 - Brief explanation
 
 #### Dosha Check
-- **Mangal Dosha** – Both charts checked
-- **Nadi Dosha** – Flagged if present
-- **Bhakoot Dosha** – Highlighted if applicable
+- **Mangal Dosha** – Both charts checked for presence and intensity.
+- **Manglik Cancellation** – Advanced logic to check if one partner's Mangal Dosha is cancelled by the presence of Saturn, Rahu, or Ketu in the same house in the partner's chart.
+- **Nadi Dosha** – Flagged if present (Same Nadi).
+- **Bhakoot Dosha** – Highlighted if applicable, including cancellation logic based on planetary friendship (Graha Maitri).
+
+#### Extra Compatibility Checks
+AstroNaksh performs 4 additional traditional checks:
+- **Mahendra**: Ensures prosperity and longevity of children.
+- **Stree Deergha**: Ensures physical and emotional well-being.
+- **Vedha**: Checks for planetary obstructions between nakshatras.
+- **Rajju**: Crucial for the longevity of the partner.
+
+#### Advanced Analysis
+- **Dosha Samyam**: A balanced check of malefic influences (Mars, Saturn, Rahu, Ketu, Sun) in sensitive houses (1, 2, 4, 7, 8, 12). If both charts have similar "malefic points", the match is considered balanced.
+- **Dasha Sandhi**: Checks if both partners are undergoing major period (Mahadasha) changes simultaneously, which can cause significant life instability.
 
 #### Remedy Suggestions
 When doshas are present, traditional remedies are suggested.

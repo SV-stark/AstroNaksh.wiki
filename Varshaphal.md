@@ -43,17 +43,53 @@ The Muntha progresses one sign per year:
 
 ### 3. Year Lord (Varshesh)
 
-The ruling planet for the year, determined by:
+The Year Lord is the ruling planet for the year, determined by its strength and aspects to the Lagna. It is chosen from five candidates (Panchadhikaris):
+1. **Muntha Lord**: Ruler of the sign where Muntha is located.
+2. **Birth Lagna Lord**: Ruler of the Natal Ascendant.
+3. **Varsha Lagna Lord**: Ruler of the Annual Ascendant.
+4. **Tri-Rashi Lord**: Ruler based on day/night birth and lagna element.
+5. **Din/Ratri Lord**: Sun (Day) or Moon (Night).
 
-| Day of Solar Return | Year Lord |
-|--------------------|-----------|
-| Sunday | Sun |
-| Monday | Moon |
-| Tuesday | Mars |
-| Wednesday | Mercury |
-| Thursday | Jupiter |
-| Friday | Venus |
-| Saturday | Saturn |
+The candidate with the highest **Panchavargiya Bala** that also aspects the Varsha Lagna is typically chosen as the Varshesh.
+
+---
+
+## 📊 Strength Calculations (Panchavargiya Bala)
+
+AstroNaksh implements rigorous Tajik Shastra rules for calculating planetary strength:
+
+### 1. Kshetra Bala (Residential)
+Based on the planet's relationship with its sign lord using **Panchadha Maitri** (5-Fold Friendship):
+- **Own Sign**: 30 units
+- **Great Friend**: 22.5 units
+- **Friend**: 15 units
+- **Neutral**: 7.5 units
+- **Enemy**: 3.75 units
+- **Great Enemy**: 1.875 units
+
+### 2. Uchcha Bala (Exaltation)
+Calculated based on the distance from the planet's exaltation point. A planet at its exact exaltation point gets 20 units.
+
+### 3. Hadda Bala (Egyptian Terms)
+Uses the traditional **Egyptian Terms** table. Strength is determined by the relationship (Panchadha Maitri) between the planet and the Term Lord (Hadda Lord) of its position.
+- **Own Term**: 15 units
+- **Great Friend**: 11.25 units
+- **Friend**: 7.5 units
+- ... scaled down to 0.937 units for Great Enemy.
+
+### 4. Drekkana Bala (D3)
+Calculated based on the planet's placement in the **D3 Divisional Chart**. Strength is determined by the relationship with the Drekkana sign lord.
+
+### 5. Navamas Bala (D9)
+Calculated based on the planet's placement in the **D9 (Navamsa) Chart**. Strength is determined by the relationship with the Navamsa sign lord.
+
+---
+
+## 🤝 Panchadha Maitri Logic
+AstroNaksh uses the combined relationship logic:
+1. **Naisargika (Natural)**: Permanent friendship/enmity.
+2. **Tatkalika (Temporal)**: Planets in 2, 3, 4, 10, 11, 12 houses from each other are temporary friends.
+3. **Panchadha (5-Fold)**: The sum of Natural and Temporal scores determines the final relationship level.
 
 ---
 
@@ -115,20 +151,22 @@ Special planetary combinations in annual charts:
 
 ## 🎯 Sahams (Arabic Parts)
 
-Sahams are sensitive points calculated for specific life areas:
+Sahams are sensitive points calculated for specific life areas. AstroNaksh calculates 7 major Sahams:
 
-| Saham | Calculation | Indicates |
-|-------|-------------|-----------|
-| **Punya (Fortune)** | Asc + Moon - Sun | General luck |
-| **Mrityu (Death)** | Asc + 8th cusp - Moon | Health threats |
-| **Karma (Profession)** | Asc + 10th cusp - Sun | Career matters |
-| **Vivaha (Marriage)** | Asc + 7th cusp - Venus | Marriage prospects |
-| **Santana (Children)** | Asc + 5th cusp - Jupiter | Child matters |
+| Saham | Formula (Day) | Formula (Night) | Indicates |
+|-------|--------------|----------------|-----------|
+| **Punya (Fortune)** | Asc + Moon - Sun | Asc + Sun - Moon | General luck & wealth |
+| **Vidya (Education)** | Asc + Sun - Jup | Asc + Jup - Sun | Learning & Intellect |
+| **Yasha (Fame)** | Asc + Jup - Sun | Asc + Sun - Jup | Reputation |
+| **Raja (Authority)** | Asc + Sat - Sun | Asc + Sun - Sat | Power & Status |
+| **Putra (Children)** | Asc + Jup - Moon | Asc + Moon - Jup | Progeny |
+| **Mitra (Friends)** | Asc + Mer - Moon | Asc + Moon - Mer | Alliances |
+| **Karma (Career)** | Asc + Mars - Sun | Asc + Sun - Mars | Profession |
 
 ### Interpreting Sahams
-- Check which house the Saham falls in
-- Aspects to the Saham
-- Lord of the Saham's strength
+- **House Placement**: The bhava where the Saham falls indicates the area of life affected.
+- **Aspects**: Benefic or malefic aspects to the Saham point modify the results.
+- **Lord Strength**: The strength of the planet ruling the Saham's sign determines the fruition level.
 
 ---
 
