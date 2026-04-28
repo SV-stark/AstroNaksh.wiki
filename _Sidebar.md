@@ -15,6 +15,7 @@
 ### Analysis Tools
 - [[Yoga & Dosha|Yoga-Dosha]]
 - [[Chart Comparison|Chart-Comparison]]
+- [[Birth Time Rectification|Birth-Time-Rectification]]
 - [[Retrograde Analysis|Retrograde-Analysis]]
 
 ### Strength Calculations
@@ -25,6 +26,7 @@
 ### Predictions
 - [[Transit Analysis|Transit-Analysis]]
 - [[Varshaphal]]
+- [[Horary (Prashna)|Horary-Prashna]]
 - [[Daily Predictions|Daily-Predictions]]
 - [[Rashiphal]]
 

@@ -117,120 +117,132 @@ AstroNaksh uses the combined relationship logic:
 #### The Annual Chart
 Full horoscope for the solar return moment.
 
-#### Key Indicators
-- Muntha position and aspects
-- Year Lord strength
-- Tri-pataki Chakra results
-- Sahams (Arabic Parts)
-
----
-
-## ⭐ Tajaka Yogas
-
-Special planetary combinations in annual charts:
-
-### Favorable Yogas
-
-| Yoga | Formation | Result |
-|------|-----------|--------|
-| **Ishrafa** | Fast planet applying to slow planet | Success in endeavors |
-| **Ithasala** | Mutual application between planets | Completion of work |
-| **Nakta** | Moon transfers light between planets | Help from intermediaries |
-| **Yamaya** | Slow planet applies to fast | Delayed but certain success |
-| **Kamboola** | Moon in kendra from two planets in aspect | Strong positive results |
-
-### Challenging Yogas
-
-| Yoga | Formation | Result |
-|------|-----------|--------|
-| **Manaau** | Separation without completion | Efforts fail |
-| **Radda** | Benefic retrograde, malefic blocks | Obstruction |
-| **Khallasara** | No aspects between relevant planets | Matters don't materialize |
-
----
-
-## 🎯 Sahams (Arabic Parts)
-
-Sahams are sensitive points calculated for specific life areas. AstroNaksh calculates 7 major Sahams:
-
-| Saham | Formula (Day) | Formula (Night) | Indicates |
-|-------|--------------|----------------|-----------|
-| **Punya (Fortune)** | Asc + Moon - Sun | Asc + Sun - Moon | General luck & wealth |
-| **Vidya (Education)** | Asc + Sun - Jup | Asc + Jup - Sun | Learning & Intellect |
-| **Yasha (Fame)** | Asc + Jup - Sun | Asc + Sun - Jup | Reputation |
-| **Raja (Authority)** | Asc + Sat - Sun | Asc + Sun - Sat | Power & Status |
-| **Putra (Children)** | Asc + Jup - Moon | Asc + Moon - Jup | Progeny |
-| **Mitra (Friends)** | Asc + Mer - Moon | Asc + Moon - Mer | Alliances |
-| **Karma (Career)** | Asc + Mars - Sun | Asc + Sun - Mars | Profession |
-
-### Interpreting Sahams
-- **House Placement**: The bhava where the Saham falls indicates the area of life affected.
-- **Aspects**: Benefic or malefic aspects to the Saham point modify the results.
-- **Lord Strength**: The strength of the planet ruling the Saham's sign determines the fruition level.
-
----
-
-## 📅 Tri-Pataki Chakra
-
-Divides the year into three parts:
-
-| Period | Duration | Focus |
-|--------|----------|-------|
-| **First Pataki** | 4 months | Based on Sun's position |
-| **Second Pataki** | 4 months | Based on Moon's position |
-| **Third Pataki** | 4 months | Based on Year Lord |
-
-Each period has its own ruling planet and themes.
-
----
-
-## 🔮 Monthly Predictions (Maasa Pravesh)
-
-For more detailed timing:
-
-### Mudda Dasha
-Annual version of Vimshottari Dasha:
-- Compressed 120-year cycle into 1 year
-- Each Mahadasha lasts days, not years
-- Precise monthly/weekly timing
-
-### Monthly Charts
-Solar return for each lunar month provides sub-yearly details.
-
----
-
-## ⚙️ Varshaphal Settings
-
-Configure in Settings:
-
-| Setting | Options |
-|---------|---------|
-| **Year Calculation** | From birthday / Jan 1 |
-| **Show Sahams** | All / Major only |
-| **Include Mudda Dasha** | On/Off |
-| **Yoga Display** | Detailed / Summary |
-
----
-
-## 📈 Year-by-Year Analysis
-
-### Compare Multiple Years
-1. Generate Varshaphal for several years
-2. Compare Muntha progression
-3. Track Year Lord patterns
-4. Identify favorable years for major decisions
-
-### Long-term Patterns
-- Every 12 years: Muntha returns to same house
-- Jupiter return every 12 years
-- Saturn return every 29.5 years
-
----
-
-## 🔗 Related Topics
-
-| Feature | Description |
-|---------|-------------|
-| [[Transit Analysis|Transit-Analysis]] | Current planetary influences |
-| [[Dasha Systems|Dasha-Systems]] | Long-term timing |
-| [[Daily Predictions|Daily-Predictions]] | Day-by-day analysis |
+120: #### Key Indicators
+121: - Muntha position and aspects
+122: - Year Lord strength
+123: - Tri-pataki Chakra results
+124: - Sahams (Arabic Parts)
+125: - **PDF Report**: Generate a beautiful annual report for the year.
+126: 
+127: ---
+128: 
+129: ## 📄 Annual PDF Report
+130: 
+131: You can export your Varshaphal analysis as a premium PDF:
+132: 1. Click the **PDF** icon on the Varshaphal screen.
+133: 2. The report will include the Annual Chart, Muntha analysis, Year Lord details, and Mudda Dasha.
+134: 
+135: For more customization, see [[PDF Reports|PDF-Reports]].
+136: 
+137: ---
+138: 
+139: ## ⭐ Tajaka Yogas
+140: 
+141: Special planetary combinations in annual charts:
+142: 
+143: ### Favorable Yogas
+144: 
+145: | Yoga | Formation | Result |
+146: |------|-----------|--------|
+147: | **Ishrafa** | Fast planet applying to slow planet | Success in endeavors |
+148: | **Ithasala** | Mutual application between planets | Completion of work |
+149: | **Nakta** | Moon transfers light between planets | Help from intermediaries |
+150: | **Yamaya** | Slow planet applies to fast | Delayed but certain success |
+151: | **Kamboola** | Moon in kendra from two planets in aspect | Strong positive results |
+152: 
+153: ### Challenging Yogas
+154: 
+155: | Yoga | Formation | Result |
+156: |------|-----------|--------|
+157: | **Manaau** | Separation without completion | Efforts fail |
+158: | **Radda** | Benefic retrograde, malefic blocks | Obstruction |
+159: | **Khallasara** | No aspects between relevant planets | Matters don't materialize |
+160: 
+161: ---
+162: 
+163: ## 🎯 Sahams (Arabic Parts)
+164: 
+165: Sahams are sensitive points calculated for specific life areas. AstroNaksh calculates 7 major Sahams:
+166: 
+167: | Saham | Formula (Day) | Formula (Night) | Indicates |
+168: |-------|--------------|----------------|-----------|
+169: | **Punya (Fortune)** | Asc + Moon - Sun | Asc + Sun - Moon | General luck & wealth |
+170: | **Vidya (Education)** | Asc + Sun - Jup | Asc + Jup - Sun | Learning & Intellect |
+171: | **Yasha (Fame)** | Asc + Jup - Sun | Asc + Sun - Jup | Reputation |
+172: | **Raja (Authority)** | Asc + Sat - Sun | Asc + Sun - Sat | Power & Status |
+173: | **Putra (Children)** | Asc + Jup - Moon | Asc + Moon - Jup | Progeny |
+174: | **Mitra (Friends)** | Asc + Mer - Moon | Asc + Moon - Mer | Alliances |
+175: | **Karma (Career)** | Asc + Mars - Sun | Asc + Sun - Mars | Profession |
+176: 
+177: ### Interpreting Sahams
+178: - **House Placement**: The bhava where the Saham falls indicates the area of life affected.
+179: - **Aspects**: Benefic or malefic aspects to the Saham point modify the results.
+180: - **Lord Strength**: The strength of the planet ruling the Saham's sign determines the fruition level.
+181: 
+182: ---
+183: 
+184: ## 📅 Tri-Pataki Chakra
+185: 
+186: Divides the year into three parts:
+187: 
+188: | Period | Duration | Focus |
+189: |--------|----------|-------|
+190: | **First Pataki** | 4 months | Based on Sun's position |
+191: | **Second Pataki** | 4 months | Based on Moon's position |
+192: | **Third Pataki** | 4 months | Based on Year Lord |
+193: 
+194: Each period has its own ruling planet and themes.
+195: 
+196: ---
+197: 
+198: ## 🔮 Monthly Predictions (Maasa Pravesh)
+199: 
+200: For more detailed timing:
+201: 
+202: ### Mudda Dasha
+203: Annual version of Vimshottari Dasha:
+204: - Compressed 120-year cycle into 1 year
+205: - Each Mahadasha lasts days, not years
+206: - Precise monthly/weekly timing
+207: 
+208: ### Monthly Charts
+209: Solar return for each lunar month provides sub-yearly details.
+210: 
+211: ---
+212: 
+213: ## ⚙️ Varshaphal Settings
+214: 
+215: Configure in Settings:
+216: 
+217: | Setting | Options |
+218: |---------|---------|
+219: | **Year Calculation** | From birthday / Jan 1 |
+220: | **Show Sahams** | All / Major only |
+221: | **Include Mudda Dasha** | On/Off |
+222: | **Yoga Display** | Detailed / Summary |
+223: 
+224: ---
+225: 
+226: ## 📈 Year-by-Year Analysis
+227: 
+228: ### Compare Multiple Years
+229: 1. Generate Varshaphal for several years
+230: 2. Compare Muntha progression
+231: 3. Track Year Lord patterns
+232: 4. Identify favorable years for major decisions
+233: 
+234: ### Long-term Patterns
+235: - Every 12 years: Muntha returns to same house
+236: - Jupiter return every 12 years
+237: - Saturn return every 29.5 years
+238: 
+239: ---
+240: 
+241: ## 🔗 Related Topics
+242: 
+243: | Feature | Description |
+244: |---------|-------------|
+245: | [[Transit Analysis|Transit-Analysis]] | Current planetary influences |
+246: | [[Dasha Systems|Dasha-Systems]] | Long-term timing |
+247: | [[Daily Predictions|Daily-Predictions]] | Day-by-day analysis |
+248: | [[PDF Reports|PDF-Reports]] | Exporting annual charts |

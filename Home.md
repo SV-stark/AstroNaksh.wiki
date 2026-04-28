@@ -22,12 +22,14 @@ AstroNaksh is a comprehensive Vedic Astrology & KP System application built with
 ### Predictive Tools
 - [[Transit Analysis|Transit-Analysis]]
 - [[Varshaphal (Annual Predictions)|Varshaphal]]
+- [[Horary Astrology (Prashna)|Horary-Prashna]]
 - [[Daily Predictions|Daily-Predictions]]
 - [[Rashiphal (Sign Predictions)|Rashiphal]]
 
 ### Analysis Features
 - [[Yoga & Dosha Detection|Yoga-Dosha]]
 - [[Chart Comparison|Chart-Comparison]]
+- [[Birth Time Rectification|Birth-Time-Rectification]]
 - [[Retrograde Analysis|Retrograde-Analysis]]
 
 ### Strength Calculations
@@ -38,7 +40,7 @@ AstroNaksh is a comprehensive Vedic Astrology & KP System application built with
 ### Additional Features
 - [[Panchang (Daily Almanac)|Panchang]]
 - [[Settings & Customization|Settings]]
-- [[PDF Report Generation|PDF-Reports]]
+- [[Premium PDF Reports|PDF-Reports]]
 - [[Chart Library & Storage|Chart-Library]]
 
 ---
@@ -54,6 +56,8 @@ AstroNaksh is a **free, open-source**, privacy-first Vedic astrology application
 | **Multiple Dasha Systems** | Vimshottari, Yogini, and Chara Dasha |
 | **100+ Yogas & Doshas** | Comprehensive detection of auspicious and challenging combinations |
 | **Divisional Charts** | 16 Varga charts (D1-D60 variations) |
+| **Premium Reports** | Professional-grade PDF reports for Birth, Matching, and Varshaphal |
+| **Horary System** | Advanced KP-based 1-249 Prashna system |
 | **Privacy First** | 100% local processing, zero cloud uploads |
 
 ---
@@ -63,6 +67,7 @@ AstroNaksh is a **free, open-source**, privacy-first Vedic astrology application
 - ✅ **Free Forever** – Open-source under GPL-3.0 license
 - ✅ **Privacy First** – All data stays on your device
 - ✅ **Professional Grade** – Swiss Ephemeris accuracy (sub-arcsecond)
+- ✅ **Premium Exports** – Beautifully designed PDF reports for sharing
 - ✅ **No Ads** – Clean, distraction-free experience
 - ✅ **Offline Capable** – Works without internet connection
 

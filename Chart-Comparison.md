@@ -189,31 +189,45 @@ AstroNaksh performs 4 additional traditional checks:
 - **Vedha**: Checks for planetary obstructions between nakshatras.
 - **Rajju**: Crucial for the longevity of the partner.
 
-#### Advanced Analysis
-- **Dosha Samyam**: A balanced check of malefic influences (Mars, Saturn, Rahu, Ketu, Sun) in sensitive houses (1, 2, 4, 7, 8, 12). If both charts have similar "malefic points", the match is considered balanced.
-- **Dasha Sandhi**: Checks if both partners are undergoing major period (Mahadasha) changes simultaneously, which can cause significant life instability.
-
-#### Remedy Suggestions
-When doshas are present, traditional remedies are suggested.
-
----
-
-## ⚙️ Settings
-
-Configure in Settings:
-
-| Setting | Options |
-|---------|---------|
-| **Matching Style** | North Indian / South Indian |
-| **Show Remedies** | Yes / No |
-| **Include Synastry** | Traditional only / Full analysis |
-
----
-
-## 🔗 Related Topics
-
-| Feature | Description |
-|---------|-------------|
-| [[Birth Chart|Birth-Chart]] | Individual chart analysis |
-| [[Yoga & Dosha|Yoga-Dosha]] | Mangal Dosha details |
-| [[Dasha Systems|Dasha-Systems]] | Timing of marriage |
+192: #### Advanced Analysis
+193: - **Dosha Samyam**: A balanced check of malefic influences (Mars, Saturn, Rahu, Ketu, Sun) in sensitive houses (1, 2, 4, 7, 8, 12). If both charts have similar "malefic points", the match is considered balanced.
+194: - **Dasha Sandhi**: Checks if both partners are undergoing major period (Mahadasha) changes simultaneously, which can cause significant life instability.
+195: 
+196: #### Remedy Suggestions
+197: When doshas are present, traditional remedies are suggested.
+198: 
+199: #### Matching PDF Report
+200: Generate a comprehensive PDF report including all Kuta scores, Dosha analysis, and synastry insights.
+201: 
+202: ---
+203: 
+204: ## 📄 Kundali Matching PDF
+205: 
+206: Export the comparison results as a professional report:
+207: 1. Click the **PDF** icon on the Chart Comparison screen.
+208: 2. The report will include the Score Card, Detailed Kuta Breakdown, and Dosha Analysis.
+209: 
+210: For more customization, see [[PDF Reports|PDF-Reports]].
+211: 
+212: ---
+213: 
+214: ## ⚙️ Settings
+215: 
+216: Configure in Settings:
+217: 
+218: | Setting | Options |
+219: |---------|---------|
+220: | **Matching Style** | North Indian / South Indian |
+221: | **Show Remedies** | Yes / No |
+222: | **Include Synastry** | Traditional only / Full analysis |
+223: 
+224: ---
+225: 
+226: ## 🔗 Related Topics
+227: 
+228: | Feature | Description |
+229: |---------|-------------|
+230: | [[Birth Chart|Birth-Chart]] | Individual chart analysis |
+231: | [[Yoga & Dosha|Yoga-Dosha]] | Mangal Dosha details |
+232: | [[Dasha Systems|Dasha-Systems]] | Timing of marriage |
+233: | [[PDF Reports|PDF-Reports]] | Exporting matching reports |
