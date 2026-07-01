@@ -16,6 +16,8 @@
 - [[Yoga & Dosha|Yoga-Dosha]]
 - [[Chart Comparison|Chart-Comparison]]
 - [[Retrograde Analysis|Retrograde-Analysis]]
+- [[Eclipse Calculations|Eclipse-Calculations]]
+- [[Ayurvedic Recommendations|Ayurvedic-Recommendations]]
 
 ### Strength Calculations
 - [[Shadbala]]
