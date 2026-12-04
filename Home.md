@@ -16,11 +16,16 @@ AstroNaksh is a comprehensive Vedic Astrology & KP System application built with
 ### Core Features
 - [[Birth Chart Generation|Birth-Chart]]
 - [[KP System Analysis|KP-System]]
+- [[Horary & KP Prashna|Horary-Prashna]]
 - [[Dasha Systems|Dasha-Systems]]
 - [[Divisional Charts (Vargas)|Divisional-Charts]]
+- [[Lal Kitab|Lal-Kitab]]
+- [[Brihat Horoscope Insights|Brihat-Insights]]
+- [[Jaimini Astrology|Jaimini-Astrology]]
 
 ### Predictive Tools
 - [[Transit Analysis|Transit-Analysis]]
+- [[Sade Sati & Panoti|Sade-Sati]]
 - [[Varshaphal (Annual Predictions)|Varshaphal]]
 - [[Daily Predictions|Daily-Predictions]]
 - [[Rashiphal (Sign Predictions)|Rashiphal]]
@@ -39,6 +44,7 @@ AstroNaksh is a comprehensive Vedic Astrology & KP System application built with
 
 ### Additional Features
 - [[Panchang (Daily Almanac)|Panchang]]
+- [[Pro Lab & Special Tools|Pro-Lab-Tools]]
 - [[Settings & Customization|Settings]]
 - [[PDF Report Generation|PDF-Reports]]
 - [[Chart Library & Storage|Chart-Library]]
@@ -53,7 +59,7 @@ AstroNaksh is a **free, open-source**, privacy-first Vedic astrology application
 |---------|-------------|
 | **Vedic Charts** | Precise birth chart calculations using Swiss Ephemeris |
 | **KP System** | Complete Krishnamurti Paddhati with 249 sub-divisions |
-| **Multiple Dasha Systems** | Vimshottari, Yogini, and Chara Dasha |
+| **Multiple Dasha Systems** | Vimshottari, Yogini, Chara, Narayana, Ashtottari, and Kalachakra Dasha |
 | **100+ Yogas & Doshas** | Comprehensive detection of auspicious and challenging combinations |
 | **Divisional Charts** | 16 Varga charts (D1-D60 variations) |
 | **Privacy First** | 100% local processing, zero cloud uploads |
@@ -74,7 +80,7 @@ AstroNaksh is a **free, open-source**, privacy-first Vedic astrology application
 
 | Metric | Value |
 |--------|-------|
-| **Supported Cities** | 50,000+ Indian cities |
+| **Supported Cities** | 208,000+ global and Indian cities (offline SQLite) |
 | **Divisional Charts** | 16 different Varga charts |
 | **Yogas Detected** | 100+ combinations |
 | **Ayanamsa Options** | Lahiri, Raman, Krishnamurti, and more |

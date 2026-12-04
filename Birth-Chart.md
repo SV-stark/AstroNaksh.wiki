@@ -133,7 +133,9 @@ Charts can be automatically saved when generated (configurable in settings).
 
 ### Export Options
 - **Share** – Send chart data to other apps
-- **PDF Report** – Generate detailed PDF reports (planned feature)
+- **PDF Report** – Generate detailed multi-page PDF reports
+- **Chart Styles** – North Indian, South Indian, East Indian, and Western wheel
+- **Upagrahas & Special Points** – Togglable in Settings (`Gulika`, `Mandi`, Aprakasha Upagrahas, `Bhrigu Bindu`, `Yogi`/`Avayogi`/`Sahayogi`, `Beeja`/`Kshetra Sphuta`)
 
 ---
 

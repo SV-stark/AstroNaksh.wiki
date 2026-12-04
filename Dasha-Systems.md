@@ -162,13 +162,31 @@ The Antardasha planet modifies the Mahadasha:
 
 ---
 
+---
+
+## 🧭 Additional Dasha Systems Supported
+
+In addition to Vimshottari, Yogini, and Chara Dashas, AstroNaksh computes:
+
+### Narayana Dasha
+- Sign-based Jaimini Phalita Dasha starting from the stronger of Lagna or 7th house.
+- Progresses zodiacally or reverse-zodiacally based on odd/even sign rules.
+
+### Ashtottari Dasha (108-Year Cycle)
+- 8-planet cycle (excluding Ketu) used in specific Rahu/Lagna conditions.
+
+### Kalachakra Dasha
+- Nakshatra-pada based Dasha system mapping Savya and Apasavya progression across signs.
+
+---
+
 ## ⚙️ Dasha Settings
 
 Customize dasha display in Settings:
 
 | Setting | Options |
 |---------|---------|
-| **Default System** | Vimshottari / Yogini / Chara |
+| **Default System** | Vimshottari / Yogini / Chara / Narayana / Ashtottari / Kalachakra |
 | **Show Levels** | Up to Pratyantardasha / Sookshma / Prana |
 | **Highlight Current** | Show current periods prominently |
 | **Past Periods** | Show/hide completed periods |

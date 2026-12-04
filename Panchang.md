@@ -170,6 +170,19 @@ Current positions of all planets for the day.
 
 ---
 
+### Extended Panchang & Muhurta Tabs
+AstroNaksh's Panchang screen also includes dedicated tabs for:
+- **Elements**: Kaliyuga year, Kali Ahargana, Dinamana/Ratrimana/Madhyahna, Anandadi & Tamil Yoga, Jeevanama & Netrama, Barhaspatya Samvatsara transition, Homahuti deity, Surya Baana, Surya Nakshatra Pada transitions, and Good Tarabalam stars.
+- **Muhurta & Inauspicious**: Vijaya, Godhuli, Pratah/Sayahna Sandhya, Nishita Muhurta, full sunrise-to-sunrise **Panchaka Rahita** schedule, **Durmuhurtam**, Dishashool, Nakshatra Shool, Rahu/Chandra/Bhadra Vasa, Monthly Panchaka, Vinchhudo, and Ganda Moola.
+- **Hora, Choghadiya & Gowri Panchangam**: Planetary hours, day/night Choghadiya, and Gowri Panchangam.
+- **Udaya Lagna**: Daily rising sign transitions.
+- **Special Yogas**: Amrit Siddhi, Sarvartha Siddhi, Ravi Pushya, Guru Pushya, Dwipushkar, Tripushkar, **Maitreya Yoga**, and **Gajachchhaya Yoga**.
+- **Pancha Pakshi Shastra**: Birth Bird selector, current Yama, and 5 Day + 5 Night Yamas.
+- **Vrathas & Sankranti**: Next Solar Sankranti ingress and monthly Ekadashi, Pradosham, Sankashti/Vinayaka Chaturthi, Amavasya, Purnima, Masa Shivaratri, and Durgashtami dates.
+- **Vedic Clock**: Live 60-ghati Vedic time dial.
+
+---
+
 ## 📅 Monthly View
 
 ### Calendar Display

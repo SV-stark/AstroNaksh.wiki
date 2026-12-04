@@ -10,8 +10,8 @@ Before installing, ensure you have:
 
 | Requirement | Version |
 |-------------|---------|
-| **Flutter SDK** | ^3.10.7 or higher |
-| **Dart SDK** | ^3.10.7 (included with Flutter) |
+| **Dart SDK** | ^3.10.7 (via Flutter SDK) |
+| **Flutter SDK** | Compatible with Dart ^3.10.7 |
 | **Git** | Latest version |
 
 ---

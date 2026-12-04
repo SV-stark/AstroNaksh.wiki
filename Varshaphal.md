@@ -150,14 +150,16 @@ Each period has its own ruling planet and themes.
 
 For more detailed timing:
 
-### Mudda Dasha
-Annual version of Vimshottari Dasha:
-- Compressed 120-year cycle into 1 year
-- Each Mahadasha lasts days, not years
-- Precise monthly/weekly timing
+### Panchadhikari (5 Annual Office-Bearers)
+AstroNaksh computes the five Tajika office-bearers for the solar return year:
+- **Muntha Lord**, **Janma Lagna Lord**, **Varsha Lagna Lord**, **Trirashi Lord**, and **Dina/Ratri Lord**
+- Includes Muntha sign and house placement in both the Varsha and Natal charts.
 
-### Monthly Charts
-Solar return for each lunar month provides sub-yearly details.
+### Mudda & Mudda Yogini Dasha
+Annual timing cycles compressed to the solar year:
+- **Mudda Dasha**: Compressed 120-year Vimshottari cycle into 1 year
+- **Mudda Yogini Dasha**: Compressed 36-year Yogini cycle into 1 solar year
+- **27 Tajika Sahams**: Full set of 27 sensitive annual points (including Punya, Vidya, Yashas, Mitra, Mahatmya, Asha, Samartha, Bhratri, Gaurava, Pitri, Rajya, Matri, Putra, Jiva, Karma, Roga, Kali, Shastra, Bandhu, Mrityu, Paradesha, Artha, Vivaha, Vyapara, Karya Siddhi, Shatru, and Jalapatana Sahams).
 
 ---
 
